@@ -1,0 +1,5 @@
+"check","value","pass"
+"max_rel_diff_cost",1.58168413536577e-15,TRUE
+"max_rel_diff_qaly",8.41524603808964e-16,TRUE
+"max_rel_diff_ly",5.7877935297853e-16,TRUE
+"status_mismatches",0,TRUE

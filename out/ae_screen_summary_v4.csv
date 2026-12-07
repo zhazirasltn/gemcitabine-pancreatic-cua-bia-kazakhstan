@@ -1,0 +1,18 @@
+ae,max_pct_any_arm,arm,meets_rule_ge5,currently_modelled
+neutropenia,34.66,Cunningham GEM-CAP,yes,yes
+sensory neuropathy,25.0,E6201 GEMOX,yes,yes
+fatigue (lethargy),21.12,Cunningham GEM-CAP,yes,yes
+infection,17.0,PA.3 GEM-ERL,yes,no
+nausea and vomiting,16.0,E6201 GEMOX,yes,no
+leukopenia,16.0,E6201 GEM,yes,no
+thrombocytopenia,15.59,GIP-1 GP,yes,no
+AST/ALT/bilirubin elevation,11.0,PA.3 GEM-ERL,yes,no
+anaemia,10.0,E6201 GEM,yes,no
+anorexia,8.0,E6201 GEM,yes,no
+other (heterogeneous),6.35,GIP-1 GEM,yes,no
+diarrhoea,6.0,PA.3 GEM-ERL,yes,yes
+rash,6.0,PA.3 GEM-ERL,yes,yes
+dehydration,5.0,E6201 GEM,yes,no
+hand-foot syndrome,3.98,Cunningham GEM-CAP,no,yes
+fever,3.59,Cunningham GEM-CAP,no,no
+stomatitis,2.39,Cunningham GEM-CAP,no,no

@@ -1,0 +1,29 @@
+Scenario,Cost GEM,Cost GEM-CAP,Cost GEMOX,Cost GP,Cost GEM-ERL,GEMOX status,GP status,Optimal 0.75×,Optimal 1.5×,Optimal 3×
+Base Base case: KZG R01A inpatient case per cycle + official scheme cost (IV drugs) + oral drugs at ceiling price (from 01.07.2026),"2,587,745","3,290,044","4,658,059","3,267,174","5,682,250",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+"S1 Pre-reform payment: G01C inpatient case per cycle, drug inside (Jan-Jun 2026)","3,796,228","4,814,416","7,524,083","5,056,220","7,206,305",dominated,dominated,GEM,GEM,GEM-CAP
+S2 Day-hospital R01A case instead of round-the-clock inpatient,"1,707,319","2,188,596","2,652,530","1,993,858","4,567,449",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+"S3 Day hospital, one R01A day case per administration day (GEM 3, GP 2, GEMOX 1 per cycle)","2,900,866","3,589,160","2,652,530","2,812,574","6,074,046",on frontier,dominated,GEMOX,GEMOX,GEMOX
+S4 Whole vials for IV drugs instead of official scheme cost (no wastage),"2,626,228","3,336,186","4,719,804","3,310,401","5,730,876",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+"S5a Cases per patient = registry hospitalisations (GEM 1.39, GEMOX 1.63, GP 1.49)","1,432,060","1,764,561","1,681,189","1,478,434","4,134,427",on frontier,extendedly dominated,GEMOX,GEM-CAP,GEM-CAP
+"S5b Time on treatment from trials (mean: GEM 87, GEMOX 79, GP 108 days; GEM-CAP and GEM-ERL as GEM)","1,773,540","1,942,090","2,456,978","2,256,852","2,888,107",dominated,dominated,GEM-CAP,GEM-CAP,GEM-CAP
+S5b2 Time on treatment from trials; GEM-CAP 111 and GEM-ERL 112 days (GEM 87 days x modelled ratio to GEM),"1,773,540","2,139,843","2,456,978","2,256,852","3,397,990",dominated,dominated,GEM-CAP,GEM-CAP,GEM-CAP
+S5c GEMOX KP RK option (a): GEM 1500 + oxaliplatin 85 mg/m2 d1+8 every 4 weeks,"2,587,745","3,290,044","3,104,789","3,267,174","5,682,250",on frontier,dominated,GEM,GEMOX,GEMOX
+S6 Erlotinib price -50%,"2,587,745","3,290,044","4,658,059","3,267,174","4,395,651",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S7 GP OS HR at lower 95% bound,"2,587,745","3,290,044","4,658,059","3,297,529","5,682,250",dominated,on frontier,GEM,GP,GP
+S7 GP OS HR at upper 95% bound,"2,587,745","3,290,044","4,658,059","3,228,611","5,682,250",dominated,dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEMOX OS HR at lower 95% bound,"2,587,745","3,290,044","4,686,694","3,267,174","5,682,250",on frontier,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEMOX OS HR at upper 95% bound,"2,587,745","3,290,044","4,630,034","3,267,174","5,682,250",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEM-CAP OS HR at lower 95% bound,"2,587,745","3,324,769","4,658,059","3,267,174","5,682,250",dominated,extendedly dominated,GEM-CAP,GEM-CAP,GEM-CAP
+S7 GEM-CAP OS HR at upper 95% bound,"2,587,745","3,242,764","4,658,059","3,267,174","5,682,250",extendedly dominated,extendedly dominated,GEM,GEM,GEM
+S7 GP effects from Heinemann 2006 alone (OS and PFS),"2,587,745","3,290,044","4,658,059","3,749,147","5,682,250",dominated,on frontier,GEM,GEM-CAP,GP
+S7 GP effects from Colucci 2010 alone (OS and PFS),"2,587,745","3,290,044","4,658,059","3,074,925","5,682,250",dominated,dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEMOX effects from Poplin 2009 alone (OS and PFS),"2,587,745","3,290,044","4,536,538","3,267,174","5,682,250",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEMOX effects from Louvet 2005 alone (OS ITT; PFS per-protocol),"2,587,745","3,290,044","4,922,208","3,267,174","5,682,250",extendedly dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S7 GEM-CAP OS HR pooled from 3 phase 3 trials (0.848),"2,587,745","3,292,269","4,658,059","3,267,174","5,682,250",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S8 Gamma distribution (OS and PFS),"2,568,036","3,171,161","4,511,674","3,201,311","5,435,013",dominated,dominated,GEM,GEM-CAP,GEM-CAP
+S8 Lognormal distribution,"2,642,071","3,428,986","4,845,021","3,368,392","5,958,594",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S8 Weibull distribution,"2,575,747","3,180,387","4,527,509","3,212,548","5,452,627",dominated,dominated,GEM,GEM-CAP,GEM-CAP
+S9 Horizon 3 years,"2,577,727","3,250,344","4,613,248","3,246,051","5,605,265",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S9 Discount 0%,"2,621,531","3,346,442","4,733,099","3,315,346","5,782,636",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S9 Discount 5%,"2,566,300","3,254,517","4,610,694","3,236,685","5,619,061",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP
+S10 Real-world survival: GEM baseline scaled by HR 1.86 (median 0.33 y),"1,822,322","2,188,474","2,983,029","2,188,160","3,544,461",dominated,extendedly dominated,GEM,GEM-CAP,GEM-CAP

@@ -1,0 +1,264 @@
+parameter,value,se,low,high,distribution,label,source
+horizon_years,5.0,,,,fixed,AD,User instruction Phase 7; protocol §8
+cycle_days,7.0,,,,fixed,AD,User instruction Phase 7 (weekly cycle)
+days_per_year,365.25,,,,fixed,AD,convention
+days_per_month,30.4375,,,,fixed,AD,365.25/12 (survival curves fitted in months)
+half_cycle,1.0,,,,fixed,AD,User instruction Phase 7 (trapezoidal half-cycle correction)
+disc_cost,0.03,,0,0.05,fixed,AD,User instruction Phase 7; protocol S12 tests 0% and 5%
+disc_qaly,0.03,,0,0.05,fixed,AD,User instruction Phase 7
+costing_approach,3.0,,,,fixed,AD,"From 01.07.2026: 3 = KZG R01A inpatient case per cycle (c_case_r01a) + IV drugs at DSM-96 ceiling price (+ oral drugs, DSM-291 p.138-1); 1 = G01C case with drug inside (pre-July 2026, scenario); 2 = drugs only (v3 approach B, not used)"
+background_mortality,1.0,,,,fixed,AD,User instruction Phase 7 (1 = on)
+lifetable_year,2019.0,,,,fixed,A,WHO GHO life table for Kazakhstan; 2019 = latest pre-COVID year (2021 as scenario)
+start_age,64.5,,,,fixed,R,"Biniyazova 2025 Table 1 (mean 64.5, SD 11.3)"
+prop_male,0.499,,,,fixed,R,"Biniyazova 2025 Table 1 (49.9% male, as printed)"
+os_gengamma_mu,1.9595184447792733,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_gengamma_sigma,0.8501084487337015,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_gengamma_Q,0.4595165847245244,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_gengamma_theta1,1.9595184447792733,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+os_gengamma_theta2,-0.16239135089074025,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+os_gengamma_theta3,0.4595165847245244,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+os_gengamma_cov11,0.009399355637175024,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov12,-0.0027944942334561995,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov13,0.015655270308867222,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov21,-0.0027944942334562008,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov22,0.003124655843676529,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov23,-0.005956297456074444,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov31,0.015655270308867226,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov32,-0.00595629745607444,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gengamma_cov33,0.03731630899718114,,,,fixed,D,inverse numerical Hessian (Phase 3)
+os_gamma_shape,1.5977565684987394,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_gamma_rate,0.1958053251925736,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_lognormal_meanlog,1.762627104419073,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_lognormal_sdlog,0.9035690606477061,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_weibull_shape,1.3004179435933096,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+os_weibull_scale,8.839511941006556,,,,fixed,D,MLE on reconstructed CUN_OS_GEM IPD
+pfs_gengamma_mu,1.4524650124090936,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_gengamma_sigma,0.8883153287883361,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_gengamma_Q,0.26117279610001076,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_gengamma_theta1,1.4524650124090936,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+pfs_gengamma_theta2,-0.11842849903618083,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+pfs_gengamma_theta3,0.26117279610001076,,,,fixed,D,unconstrained parameter (flexsurv scale) for multivariate-normal PSA
+pfs_gengamma_cov11,0.008637827900805554,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov12,-0.001295888436342668,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov13,0.012766985862738044,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov21,-0.0012958884363426704,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov22,0.002223940059740934,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov23,-0.002535693942792971,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov31,0.012766985862738046,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov32,-0.002535693942792968,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gengamma_cov33,0.029005377762525424,,,,fixed,D,inverse numerical Hessian (Phase 3)
+pfs_gamma_shape,1.505755412970719,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_gamma_rate,0.2749281850248789,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_lognormal_meanlog,1.336733941271396,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_lognormal_sdlog,0.9068171912024385,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_weibull_shape,1.2227486087688442,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+pfs_weibull_scale,5.876094227885968,,,,fixed,D,MLE on reconstructed CUN_PFS_GEM IPD
+dist_os,1.0,,,,fixed,D,1 = generalised gamma (Phase 3 base case); 2 = gamma; 3 = lognormal; 4 = Weibull
+dist_pfs,1.0,,,,fixed,D,as dist_os
+hr_os_erl,0.81,0.09700889267336883,0.67,0.98,lognormal (SE on log scale),P,"PA.3 OS, 100-mg cohort (GEM-ERL vs GEM); SE (ln UCL − ln LCL)/3.92"
+hr_os_cap,0.8585588939563946,0.0875,0.7232525216000706,1.0191784368215824,lognormal (SE on log scale),P,Cunningham 2009 OS (GEM-CAP vs GEM); SE exact (Fig 4)
+hr_pfs_erl,0.77,0.09257793206361441,0.64,0.92,lognormal (SE on log scale),P,"PA.3 PFS, all doses (GEM-ERL vs GEM); SE (ln UCL − ln LCL)/3.92"
+hr_pfs_cap,0.78,0.08748590589970164,0.66,0.93,lognormal (SE on log scale),P,Cunningham 2009 PFS (GEM-CAP vs GEM); SE (ln UCL − ln LCL)/3.92
+price_erl100,11787.15,,2946.7875,11787.15,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 1104"
+price_gem1000,6552.74,,,,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 201"
+price_gem200,2124.03,,,,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 202"
+price_cap500,226.47,,,,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 416"
+bsa,1.7,,1.5,2.0,fixed,A,range 1.5–2.0
+gem_mg_m2,1000.0,,,,fixed,P,PA.3 p1961; Cunningham p5514
+cap_mg_m2_bid,880.0,,830,880,fixed,O,KP RK-2023 (S8 alternative 830 mg/m2 Cunningham)
+cap_days_on,21.0,,,,fixed,P,Cunningham p5514: d1–21 q28
+erl_mg_day,100.0,,,,fixed,P,PA.3 100-mg cohort (base-case effect)
+rdi,1.0,,0.8,1.0,fixed,A,no numeric RDI reported
+vial_wastage,0.0,,,,fixed,O,0 = IV drug cost per cycle equals the official cost of the chemotherapy scheme code; 1 = whole vials (scenario S4)
+gem_induction_weeks,8.0,,,,fixed,P,PA.3 p1961 / Cunningham GEM arm: 7 weekly doses then 1-week rest
+gem_cycle_weeks,4.0,,,,fixed,P,"d1,8,15 q28"
+c_kzg_g01c_day,424127.33,,,,gamma (±25%),O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176, 31.12.2025), Annex 9 row 33"
+c_kzg_r06a_day,113899.38,,,,gamma (±25%),O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176, 31.12.2025), Annex 9 row 99"
+c_oncologist,4556.08,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 row 42"
+c_cbc,1754.47,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 row 150"
+c_biochem,480.9,,,,fixed,D; O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 (5 items)"
+c_ca199,3839.02,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 row 662"
+c_ct_chest,24987.02,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 row 1400"
+c_ct_abd,25421.03,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 7 row 1402"
+c_pall_bedday,17263.43,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 17"
+c_pall_mobile,8722.17,,,,fixed,O,"MoH Order ҚР ДСМ-170/2020 (ed. No.176), Annex 19"
+n_cbc_per_gem_dose,1.0,,,,fixed,O,gemcitabine SmPC §4.2 (Kelun-Kazpharm): blood count before each dose
+n_biochem_per_cycle,1.0,,0.5,2,fixed,A,per 28-day cycle
+n_onc_per_cycle,1.0,,0.5,2,fixed,A,per 28-day cycle on treatment
+n_ca199_per_cycle,1.0,,0,1,fixed,A,per 28-day cycle
+ct_interval_weeks,8.0,,8,12,fixed,A,protocol C6; PA.3 imaged q8wk
+pd_mobile_visits_week,0.5,,0,1,fixed,A,"palliative mobile team, visits per week in PD"
+pd_onc_visits_week,0.25,,0,0.5,fixed,A,oncologist visits per week in PD
+terminal_beddays,10.0,,0,20,fixed,A,"palliative bed-days in the last month of life, one-off at death"
+p_second_line,0.29831144465290804,,0.15,0.45,fixed,P,Cunningham p5516: 159/533 received post-trial treatment — applied to all arms
+n_kzg_second_line,3.0,,1,6,fixed,A,"number of second-line cost units (c_2l_course, pre-reform G01C all-inclusive proxy) per patient receiving second-line treatment"
+ae_cost_per_event,90955.04,,90955.04,227378.83,fixed,O; A,"one R01A day-hospital case per grade 3-4 AE (Order No.76, Annex 6, row 1) [ASSUMP]: most events occur during the chemotherapy admission or are laboratory events; DSA upper bound = R01A inpatient case 227,378.83; pre-reform scenario S1 uses R06A inpatient 167,046.88"
+u_pf,0.81,0.0133,,,"beta(702.82, 164.86)",P,Romanus 2012 Table 2
+u_pd,0.73,0.025,,,"beta(230.19, 85.14)",P,Romanus 2012 Table 2
+u_decrement_erl_ontx,0.0,,-0.05,0,fixed,P,PA.3 / Cunningham: no global QoL difference (S10 scenario)
+ae_duration_days,21.0,,7,28,fixed,A; P,Nafees 2008 p.2: health states describe a three-week period; decrement applied for 21 days per event; DSA 7-28
+du_neut,-0.08973,0.01543,,,normal (bounded ≤0),P,Nafees 2008 Table 2
+p_neuro_gem,0.0,,,,beta (n from trial),P,Cunningham GEM arm: not reported (Poplin 2009 GEM arm: 0%)
+p_neut_gem,0.2189999999999999,,,,beta (n from trial),P,Cunningham GEM arm (double-extracted)
+p_neut_erl,0.24,,,,beta (n from trial),P,PA.3 ERL arm (double-extracted)
+p_neut_cap,0.347,,,,beta (n from trial),P,Cunningham GEM-CAP arm (double-extracted)
+du_fatig,-0.07346,0.01849,,,normal (bounded ≤0),P,Nafees 2008 Table 2
+p_fatig_gem,0.206,,,,beta (n from trial),P,Cunningham GEM arm
+p_fatig_erl,0.15,,,,beta (n from trial),P,PA.3 ERL arm
+p_fatig_cap,0.211,,,,beta (n from trial),P,Cunningham GEM-CAP arm
+du_diarr,-0.0468,0.01553,,,normal (bounded ≤0),P,Nafees 2008 Table 2
+p_diarr_gem,0.045,,,,beta (n from trial),P,Cunningham GEM arm
+p_diarr_erl,0.06,,,,beta (n from trial),P,PA.3 ERL arm
+p_diarr_cap,0.048,,,,beta (n from trial),P,Cunningham GEM-CAP arm
+du_rash,-0.03248,0.01171,,,normal (bounded ≤0),P,Nafees 2008 Table 2
+p_rash_gem,0.0,,,,beta (n from trial),P,Cunningham GEM arm
+p_rash_erl,0.06,,,,beta (n from trial),P,PA.3 ERL arm
+p_rash_cap,0.0,,,,beta (n from trial),P,Cunningham GEM-CAP arm
+thr_usd_base,10833.0,,,,fixed,P,Kostyuk 2026 (ISPOR EE410): 0.75 × GDP per capita
+thr_usd_low,8378.0,,,,fixed,P,Kostyuk 2026: 0.58 × GDP per capita
+kzt_per_usd,479.28,,448.44,521.37,fixed,O,"NBK official USD/KZT, mean of calendar days 01.01–22.09.2026"
+gdp_pc_usd,14445.0,,,,fixed,P,"Kostyuk 2026 abstract: 2024 GDP per capita USD 14,445"
+thr_usd_1x,14445.0,,,,fixed,D,1 × GDP per capita
+thr_usd_1_5x,21667.5,,,,fixed,D,1.5 × GDP per capita (severity-weighted)
+thr_usd_3x,43335.0,,,,fixed,D,3 × GDP per capita
+prog_rule,1.0,,,,fixed,AD,Authors' decision Phase 15: 1 = every PF exit counted as a progression
+n_psa,5000.0,,,,fixed,AD,User instruction Phase 8
+psa_seed,20260922.0,,,,fixed,AD,random seed
+cv_tariff,0.1,,,,fixed,A,PSA: gamma CV for official unit costs (tariffs)
+cv_resource,0.25,,,,fixed,A,PSA/DSA: gamma CV for assumed resource use
+n_ae_erl,282.0,,,,fixed,P,PA.3 erlotinib safety population
+n_ae_cap,251.0,,,,fixed,P,Cunningham GEM-CAP safety population
+n_ae_gem,247.0,,,,fixed,P,Cunningham GEM safety population
+n_second_line_trial,533.0,,,,fixed,P,Cunningham randomised N
+p_no_rash,0.2801418439716312,,,,fixed,P,PA.3 p1963: no rash 79/282 — S3
+rash_check_week,8.0,,,,fixed,P,stop erlotinib at 8 weeks if no rash
+hr_os_cap_meta,0.86,0.06823453192200547,0.75,0.98,lognormal,P,Cunningham Fig 4 pooled meta-analysis 0.86 (0.75–0.98) — S5
+pa3base_os_gengamma_mu,1.9612692066496678,,,,fixed,D,gengamma on reconstructed PA3_OS_100_PBO IPD — PA.3-baseline scenario
+pa3base_os_gengamma_sigma,0.7681544908464054,,,,fixed,D,as above
+pa3base_os_gengamma_Q,0.7078370384735724,,,,fixed,D,as above
+pa3base_pfs_gengamma_mu,1.1678558481116945,,,,fixed,D,gengamma on reconstructed PA3_PFS_all_PBO IPD — PA.3-baseline scenario
+pa3base_pfs_gengamma_sigma,0.8142711130306056,,,,fixed,D,as above
+pa3base_pfs_gengamma_Q,-0.10332256171357723,,,,fixed,D,as above
+own_os_cap_gengamma_mu,2.1722483413423306,,,,fixed,D,gengamma on reconstructed CUN_OS_CAP IPD — S6
+own_os_cap_gengamma_sigma,0.8521507716856531,,,,fixed,D,as above
+own_os_cap_gengamma_Q,0.6025712082398982,,,,fixed,D,as above
+own_pfs_cap_gengamma_mu,1.8454240889561202,,,,fixed,D,gengamma on reconstructed CUN_PFS_CAP IPD — S6
+own_pfs_cap_gengamma_sigma,0.8591313998975626,,,,fixed,D,as above
+own_pfs_cap_gengamma_Q,0.6645786333907403,,,,fixed,D,as above
+own_os_erl_gengamma_mu,1.9650535106088143,,,,fixed,D,gengamma on reconstructed PA3_OS_100_ERL IPD — S6
+own_os_erl_gengamma_sigma,0.8094146105321065,,,,fixed,D,as above
+own_os_erl_gengamma_Q,0.3987710769892595,,,,fixed,D,as above
+own_pfs_erl_gengamma_mu,1.2380226251736275,,,,fixed,D,gengamma on reconstructed PA3_PFS_all_ERL IPD — S6
+own_pfs_erl_gengamma_sigma,0.8337390580423969,,,,fixed,D,as above
+own_pfs_erl_gengamma_Q,-0.37891609206655574,,,,fixed,D,as above
+pop_incident,1363.9,,,,fixed,D,"D1: 6.9/100,000 × 2023 population"
+pop_advanced,0.743,,,,fixed,P,D2: stage III–IV share
+pop_chemo,1.0,,,,fixed,A,population EVPI upper bound
+decision_years,5.0,,,,fixed,A,decision horizon for population EVPI
+bia_n_erl_per_year,100.0,,,,fixed,A,per-100-patient illustration (not used in the final analysis)
+inc_rate_2014,5.9,,,,fixed,P,"Biniyazova 2025: crude incidence 5.9/100,000 (2014)"
+inc_rate_2023,6.9,,,,fixed,P,"Biniyazova 2025: crude incidence 6.9/100,000 (2023)"
+sw_cap_meta,0.0,,,,fixed,AD,S5: 1 = GEM-CAP OS HR from pooled meta-analysis
+sw_own_arm,0.0,,,,fixed,AD,S6: 1 = each trial's own experimental-arm curves (GEM-CAP and GEM-ERL only)
+sw_rash_guided,0.0,,,,fixed,AD,S3: rash-guided erlotinib
+hr_os_ox,0.8678052822749163,0.07358390629645016,0.751,1.002,lognormal (SE on log scale),D; P,"Fixed-effect pooling of Louvet 2005 ITT (HR 1.18 [0.94-1.51] GEM vs GEMOX, n = 326, p.3512-3513, inverted) and Poplin 2009 (HR 0.88 [0.73-1.05]); repository file"
+hr_pfs_ox,0.8327,0.07445089971336981,0.720,0.963,lognormal (SE on log scale),D; P,"Fixed-effect pooling of Louvet 2005 (PFS HR 1.287 [1.014-1.688] GEM vs GEMOX, inverted) and Poplin 2009 (derived from stratified log-rank P=.10, 485 events, direction from medians 2.7 vs 2.6 mo); Louvet PFS reported for the per-protocol population only (n = 313); reproduced in repository file"
+hr_pfs_ox_louvet,0.7770,0.13001297345889032,0.602,1.003,lognormal,P,Louvet 2005 PFS only (scenario); reproduced in repository file
+price_ox50,3723.83,,,,fixed,O,MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026): oxaliplatin 50 mg vial (protocol Block C0)
+ox_mg_m2,100.0,,85,100,fixed,O,KP RK-2023 GEMOX option 2 (gemcitabine 1000 mg/m2 d1 + oxaliplatin 100 mg/m2 d2 every 2 weeks) = Louvet 2005 / Poplin 2009 schedule
+ox_cycle_weeks,2.0,,,,fixed,O,KP RK-2023 GEMOX option 2: every 2 weeks
+ox_kzg_per_course,1.0,,0.5,2,fixed,O; A,"KZG R01A cases per 2-weekly GEMOX cycle (d1-d2 in one admission); a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; DSA 0.5-2"
+du_neuro,-0.07346,0.01849,,,normal (bounded ≤0),A,"grade 3 sensory neuropathy: no pancreatic-specific value; set equal to the Nafees 2008 fatigue decrement, varied in DSA"
+p_neut_ox,0.22,,,,beta (n from trial),P,"Poplin 2009 Table 3, GEMOX arm (n=263): grade 3 11% + grade 4 11%"
+p_fatig_ox,0.17,,,,beta (n from trial),P,Poplin 2009 Table 3: grade 3 15% + grade 4 2%
+p_diarr_ox,0.06,,,,beta (n from trial),P,Poplin 2009 Table 3: grade 3 6%
+p_neuro_ox,0.25,,,,beta (n from trial),P,Poplin 2009 Table 3: sensory neuropathy grade 3 25% (Louvet 2005: 19.1%)
+n_ae_ox,263.0,,,,fixed,P,Poplin 2009 GEMOX safety population
+rw_n_gem,805.0,,,,fixed,R,"Biniyazova 2026 (Sci Rep) Suppl. Table 6, first hospitalisation 2016-2023: gemcitabine monotherapy"
+rw_n_ox,339.0,,,,fixed,R,Biniyazova 2026 Suppl. Table 6: gemcitabine + oxaliplatin
+rw_n_cap,11.0,,,,fixed,R,Biniyazova 2026 Suppl. Table 6: gemcitabine + capecitabine
+rw_n_erl,2.0,,,,fixed,R,Biniyazova 2026 Suppl. Table 6: gemcitabine + erlotinib
+rw_n_gp,203.0,,,,fixed,R,Biniyazova 2026 Suppl. Table 6: gemcitabine + cisplatin (modelled in v4)
+rw_n_chemo_total,2155.0,,,,fixed,R,"Biniyazova 2026: patients receiving chemotherapy at first hospitalisation, 2016-2023"
+rw_years,8.0,,,,fixed,P,Biniyazova 2026: 2016-2023
+hr_os_gp,0.9927997163143563,0.08751886700686257,0.8363064566445196,1.178576667539501,lognormal (SE on log scale),D; P,"Fixed-effect pooling of Heinemann 2006 (HR 0.80; CI 0.59-1.08 from Colucci 2010 Fig 4) and Colucci 2010 (HR 1.10, 0.89-1.35); repository file"
+hr_pfs_gp,0.8940339282728925,0.08371687743822066,0.7587418954482261,1.0534500199582042,lognormal (SE on log scale),D; P,"Fixed-effect pooling of Heinemann 2006 (PFS HR 0.75, SE from log-rank P=.053) and Colucci 2010 (PFS HR 0.97, 0.80-1.19)"
+hr_pfs_gp_colucci,0.97,0.10130208043869608,0.7953224598400641,1.1830421590120954,lognormal,P,Colucci 2010 Results: PFS HR 0.97 (0.80-1.19) (reference only)
+price_cis20,1362.15,,,,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 1057: cisplatin 20 mg/20 ml vial"
+price_cis50,2612.17,,,,fixed,O,"MoH Order ҚР ДСМ-96 Annex 1 (ed. 05.06.2026), Adilet 20.09.2026, row 1058: cisplatin 50 mg vial"
+cis_mg_m2,25.0,,,,fixed,O,KP RK-2023 section 5.3 item 6 (GP): cisplatin 25 mg/m2 d1 and d8 every 21 days
+gp_cycle_weeks,3.0,,,,fixed,O,"KP RK-2023 section 5.3 item 6: gemcitabine 1000 mg/m2 + cisplatin d1 and d8, every 21 days"
+gp_kzg_per_course,1.0,,0.5,2,fixed,O; A,"KZG R01A cases per 21-day GP cycle (d1-d8 in one admission); a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; DSA 0.5-2"
+p_neut_gp,0.24731182795698925,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n=186): grade 3 35 + grade 4 11 of 186"
+p_fatig_gp,0.053763440860215055,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n=186): grade 3 10 of 186"
+p_diarr_gp,0.005376344086021506,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n=186): grade 4 1 of 186"
+p_rash_gp,0.0,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n=186): skin grade 3-4: 0"
+p_neuro_gp,0.010752688172043012,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n=186): neuropathy grade 3 2 of 186"
+n_ae_gp,186.0,,,,fixed,P,Colucci 2010 GP safety population (Table 3)
+baseline_hr_scale_os,1.0,,,,fixed,AD,Real-world survival scenario: HR applied to the GEM baseline OS
+baseline_hr_scale_pfs,1.0,,,,fixed,AD,Real-world survival scenario: same HR applied to baseline PFS [ASSUMP when on]
+reg_median_os_years,0.33,,,,fixed,R,"Biniyazova 2026 Sci Rep, Results (survival analysis): median OS of non-resected hospitalised patients 0.33 years"
+reg_os5y,0.112,,0.102,0.122,fixed,R,Biniyazova 2026 Sci Rep: 5-year survival of non-resected patients 11.2% (95% CI 10.2-12.2)
+reg_median_os_months_cancers,2.86,,,,fixed,R,Biniyazova 2025 Cancers section 3.3: median survival 2.86 months (all incident cases 2014-2023)
+reg_os5y_cancers,0.109,,,,fixed,R,Biniyazova 2025 Cancers section 3.3: 5-year survival 10.9% (10.31-11.56)
+bia_coverage_mult,1.0,,1,2,fixed,AD,BIA patients multiplier; 2 = registry under-capture scenario (Sci Rep Discussion: incident hospitalisation rate twice lower than incidence)
+c_case_r01a,227378.83,,,,fixed,O,"Order No.76 of 10.07.2026, Annex 6 (new Annex 9 to DSM-170), row 1 KZG R01A 'ЗНО без хирургического лечения', round-the-clock inpatient (cost-weight 1.2947); in force from 01.07.2026. Setting: round-the-clock inpatient chemotherapy, one admission per cycle (GEM d1,8,15; GP d1-d8; GEMOX d1-2) [ASSUMP]: tested by day-hospital scenarios S2/S3 and registry cases S5)"
+c_r01a_day,90955.04,,,,fixed,O,as c_case_r01a: R01A day hospital
+gem_induction_cases,2.0,,1,2,fixed,A,"KZG cases in the 8-week GEM induction (7 weekly doses; GEM and GEM-ERL): 2 admissions (weeks 1 and 5); thereafter one case per 4-week cycle (d1,8,15); DSA 1-2"
+oral_dispense_cases,0.0,,0,1,fixed,A,"extra R01A day-hospital case per cycle to dispense oral capecitabine/erlotinib (DSM-291 p.138-1; GEM-CAP, GEM-ERL); base 0 (dispensed within the chemotherapy admission or via ALO); DSA 0-1"
+c_kzg_g01c_case,440832.01,,,,fixed,O,"pre-reform G01C 'ЗНО органов пищеварения с ХТ', round-the-clock inpatient (cost-weight 3.1826), drug inside; MoH Order ҚР ДСМ-170/2020 ed. No.176 (31.12.2025), Annex 9 row 33; scenario S1 (Jan-Jun 2026); day tariff 424,127.33"
+c_kzg_r06a_inpatient,167046.88,,,,fixed,O,"pre-reform R06A 'ЗНО без специфического лечения', round-the-clock inpatient (cost-weight 1.206); ДСМ-170 ed. No.176, Annex 9 row 99; cost per grade 3-4 AE in scenario S1"
+c_r01a_inpatient,227378.83,,,,fixed,O,"Order No.76 of 10.07.2026, Annex 6, row 1 KZG R01A, inpatient (cost-weight 1.2947)"
+c_2l_course,424127.33,,212063.665,636190.995,fixed,A,"cost per second-line chemotherapy course: pre-reform all-inclusive G01C day case (DSM-170 ed. No.176, Annex 9 row 33) used as proxy for R01A case + second-line drugs (second-line regimen not specified); same for all strategies; DSA +/-50%"
+case_rule,1.0,,,,fixed,O; A,"1 = one KZG R01A case per chemotherapy cycle: a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; 2 = one case per administration day, possible only in day-hospital care; scenario S3 with R01A day tariff (appendix)"
+reg_hosp_GEM,1.387577639751553,,,,fixed,D; R,Biniyazova 2026 Suppl. Table 6: chemotherapy hospitalisations 1-6 with the regimen / first hospitalisations (GEM 805+204+68+34+6 = 1117 / 805; GEMOX 339+160+38+10+5+2 = 554 / 339; GP 203+62+25+8+3+1 = 302 / 203)
+reg_hosp_OX,1.6342182890855457,,,,fixed,D; R,Biniyazova 2026 Suppl. Table 6: chemotherapy hospitalisations 1-6 with the regimen / first hospitalisations (GEM 805+204+68+34+6 = 1117 / 805; GEMOX 339+160+38+10+5+2 = 554 / 339; GP 203+62+25+8+3+1 = 302 / 203)
+reg_hosp_GP,1.4876847290640394,,,,fixed,D; R,Biniyazova 2026 Suppl. Table 6: chemotherapy hospitalisations 1-6 with the regimen / first hospitalisations (GEM 805+204+68+34+6 = 1117 / 805; GEMOX 339+160+38+10+5+2 = 554 / 339; GP 203+62+25+8+3+1 = 302 / 203)
+reg_hosp_CAP,1.387577639751553,,,,fixed,A,GEM-CAP: GEM value used (registry n=11 too small)
+reg_hosp_ERL,1.387577639751553,,,,fixed,A,GEM-ERL: GEM value used (registry n=2 too small)
+case_mult_GEM,1.0,,,,fixed,AD,multiplier on cases per patient (registry-hospitalisation scenario; 1 = off)
+case_mult_CAP,1.0,,,,fixed,AD,multiplier on cases per patient (registry-hospitalisation scenario; 1 = off)
+case_mult_OX,1.0,,,,fixed,AD,multiplier on cases per patient (registry-hospitalisation scenario; 1 = off)
+case_mult_GP,1.0,,,,fixed,AD,multiplier on cases per patient (registry-hospitalisation scenario; 1 = off)
+case_mult_ERL,1.0,,,,fixed,AD,multiplier on cases per patient (registry-hospitalisation scenario; 1 = off)
+ae_screen_threshold,0.05,,,,fixed,AD,"grade 3-4 AEs with incidence >=5% in any arm of the source RCTs are modelled, except laboratory-only events without a valued health state, events overlapping a modelled AE, events with similar incidence across arms, and heterogeneous or unvalued categories repository file; Table S4a; author decisions 09.11.2026)"
+du_nv,-0.04802,0.01618,,,normal (bounded ≤0),P,"Nafees 2008 (HQLO 6:84) Table 2 p.7: UK general public, standard gamble, second-line NSCLC vignettes: nausea and vomiting decrement"
+du_thromb,-0.08973,0.01543,-0.08973,0,= du_neut (linked),A,grade 3-4 thrombocytopenia: not valued by Nafees 2008; set equal to the Nafees 2008 neutropenia decrement (the other valued haematological toxicity); DSA from 0 to du_neut; PSA linked to du_neut
+du_anaem,-0.08973,0.01543,-0.08973,0,= du_neut (linked),A,grade 3-4 anaemia: not valued by Nafees 2008; set equal to the Nafees 2008 neutropenia decrement (the other valued haematological toxicity); DSA from 0 to du_neut; PSA linked to du_neut
+p_thromb_gem,0.05668016194331984,,,,beta (n from trial),P,"Cunningham 2009 Table 3, GEM arm: 14 of 247 (double-extracted, extraction log to"
+p_thromb_cap,0.11155378486055777,,,,beta (n from trial),P,"Cunningham 2009 Table 3, GEM-CAP arm: 28 of 251 (double-extracted, extraction log to"
+p_thromb_erl,0.1,,,,beta (n from trial),P,"Moore 2007 (PA.3) Results p.1962: grade 3/4 thrombocytopenia 10% (erlotinib arm, n = 282) (double-extracted, extraction log to"
+p_thromb_ox,0.11,,,,beta (n from trial),P,"Poplin 2009 Table 3, GEMOX arm (n = 263): platelets grade 3 10% + grade 4 1% (double-extracted, extraction log to"
+p_thromb_gp,0.15591397849462366,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm (n = 186): grade 3 22 + grade 4 7 (double-extracted, extraction log to"
+p_anaem_gem,0.05668016194331984,,,,beta (n from trial),P,"Cunningham 2009 Table 3, GEM arm: 14 of 247 (double-extracted, extraction log to"
+p_anaem_cap,0.035856573705179286,,,,beta (n from trial),P,"Cunningham 2009 Table 3, GEM-CAP arm: 9 of 251 (double-extracted, extraction log to"
+p_anaem_erl,0.05668016194331984,,0,0.10,beta (n from trial),A,"not reported in PA.3 (Moore 2007); Cunningham GEM-arm value used (PA.3: incidence of other adverse events similar in both arms); DSA 0 to 0.10 (highest modelled arm, Poplin 2009 GEM) (double-extracted, extraction log to"
+p_anaem_ox,0.055,,,,beta (n from trial),P,"Poplin 2009 Table 3, GEMOX arm: haemoglobin grade 3 5% + grade 4 '<1%' (coded 0.5%) (double-extracted, extraction log to"
+p_anaem_gp,0.04838709677419355,,,,beta (n from trial),P,"Colucci 2010 Table 3, gemcitabine + cisplatin arm: grade 3 9 of 186 (double-extracted, extraction log to"
+p_nv_gem,0.06072874493927125,,,,beta (n from trial),P; A,"Cunningham 2009 Table 3, GEM arm: nausea 15, vomiting 14 of 247; larger of the two used (overlap not reported) (double-extracted, extraction log to"
+p_nv_cap,0.06772908366533864,,,,beta (n from trial),P; A,"Cunningham 2009 Table 3, GEM-CAP arm: nausea 17, vomiting 15 of 251; larger of the two used (double-extracted, extraction log to"
+p_nv_erl,0.06072874493927125,,0,0.16,beta (n from trial),A,"not reported in PA.3 (Moore 2007); Cunningham GEM-arm value used (as for anaemia); DSA 0 to 0.16 (highest modelled arm, Poplin 2009 GEMOX) (double-extracted, extraction log to"
+p_nv_ox,0.16,,,,beta (n from trial),P,"Poplin 2009 Table 3, GEMOX arm: nausea and vomiting grade 3 15% + grade 4 1% (double-extracted, extraction log to"
+p_nv_gp,0.026881720430107527,,,,beta (n from trial),P; A,"Colucci 2010 Table 3, gemcitabine + cisplatin arm: nausea 5, vomiting 5 of 186; larger of the two used (double-extracted, extraction log to"
+tot_cap_days,0.0,,,,fixed,AD,"time-on-treatment cap in days applied to all strategies (0 = off: treatment until progression, base case as in the source trials); scenarios S5b and S5b2"
+tot_mean_days_gem,87.0,,,,fixed,P,"Poplin 2009 Table 2 (No. of cycles received and off-treatment reason): mean duration on treatment, GEM arm 87 days (SD 94)"
+tot_mean_days_ox,79.0,,,,fixed,P,"Poplin 2009 Table 2 (No. of cycles received and off-treatment reason): mean duration on treatment, GEMOX arm 79 days (SD 88)"
+hein_tot_months_gp,4.1,,,,fixed,P,Heinemann 2006 Results (Treatment Administration): median duration of treatment 4.1 months GemCis
+hein_tot_months_gem,3.3,,,,fixed,P,Heinemann 2006 Results (Treatment Administration): median duration of treatment 3.3 months Gem
+tot_mean_days_gp,108.0909090909091,,,,fixed,D; A,GP mean time on treatment = Poplin GEM mean (87 days) x Heinemann GP/GEM ratio of median treatment duration (4.1/3.3) [ASSUMP: same ratio for mean]
+tot_mean_days_cap,87.0,,,,fixed,A,GEM-CAP: time on treatment not published (Cunningham 2009); GEM value (Poplin 2009) used
+tot_mean_days_erl,87.0,,,,fixed,A,GEM-ERL: time on treatment not published (PA.3); GEM value (Poplin 2009) used
+ox_schedule,2.0,,,,fixed,AD,"GEMOX schedule: 2 = KP RK-2023 option (b) GEM 1000 mg/m2 d1 + oxaliplatin 100 mg/m2 d2 every 2 weeks (Louvet 2005, Poplin 2009; base); 1 = option (a) every 4 weeks (scenario, efficacy equal [ASSUMP])"
+ox_a_gem_mg_m2,1500.0,,,,fixed,O,"KP RK-2023 section 5.3, GEMOX option (a): gemcitabine 1500 mg/m2 d1 and d8 every 4 weeks (extraction log"
+ox_a_ox_mg_m2,85.0,,,,fixed,O,"KP RK-2023 section 5.3, GEMOX option (a): oxaliplatin 85 mg/m2 d1 and d8 every 4 weeks"
+ox_a_cycle_weeks,4.0,,,,fixed,O,"KP RK-2023 GEMOX option (a): 4-week cycle, one admission d1-d8 per cycle [ASSUMP]"
+kzg_per_cycle_GEM,1.0,,0.5,2,fixed,O; A,"KZG R01A cases per GEM cycle (d1,8,15 in one admission); a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; DSA 0.5-2"
+kzg_per_cycle_CAP,1.0,,0.5,2,fixed,O; A,"KZG R01A cases per GEM-CAP cycle (d1,8,15 in one admission); a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; DSA 0.5-2"
+kzg_per_cycle_ERL,1.0,,0.5,2,fixed,O; A,"KZG R01A cases per GEM-ERL cycle (d1,8,15 in one admission); a treated case runs from admission to discharge (Order ҚР ДСМ-309/2020 as amended by ҚР ДСМ-85), so a continuous stay is paid as one KZG case (ДСМ-291 pp.132, 135, 142) [KZ-OFF]; one admission per chemotherapy cycle [ASSUMP]; DSA 0.5-2"
+hr_os_gp_hein,0.8,0.15423594208553298,0.5912948753622254,1.0823702803240738,lognormal,P,Heinemann 2006 OS HR 0.80 (CI 0.59-1.08 from Colucci 2010 Fig 4); single-trial scenario
+hr_pfs_gp_hein,0.75,0.14867898152919254,0.560409494944468,1.0037303169814051,lognormal,P,Heinemann 2006 PFS HR 0.75 (SE from log-rank P = .053); single-trial scenario
+hr_os_gp_col,1.1,0.10628726139681144,0.8931425998706499,1.3547668649723341,lognormal,P,Colucci 2010 OS HR 1.10 (0.89-1.35); single-trial scenario
+hr_os_ox_louvet,0.8474576271186441,0.12091677660499224,0.6686416813191235,1.0740946157360387,lognormal,P,"Louvet 2005 ITT OS HR 1.18 (0.94-1.51), GEM vs GEMOX, inverted; single-trial scenario"
+hr_os_ox_poplin,0.88,0.09273152769040174,0.7337522612928569,1.0553970881609587,lognormal,P,Poplin 2009 OS HR 0.88 (0.73-1.05); single-trial scenario
+hr_pfs_ox_poplin,0.8612435795321479,0.09081532183729997,0.7208150656960131,1.0290302444901434,lognormal,D; P,Poplin 2009 PFS HR derived from stratified log-rank P = .10 and 485 events; single-trial scenario
+hr_os_cap_pool3,0.8484611970300651,0.05930330153485665,0.7553581572281681,0.9530398208809407,lognormal,D; P,"Fixed-effect pooling of Cunningham 2009, Herrmann 2007 and Lee 2017 (selection pool, Table 1); scenario; PFS kept from Cunningham"

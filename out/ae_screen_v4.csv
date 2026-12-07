@@ -1,0 +1,87 @@
+ae,trial,arm,n_events,N,pct_pass1,pct_pass2,extraction,source,note,max_pct_any_arm,max_arm,meets_rule_ge5,nafees_value,currently_modelled
+anaemia,Cunningham,GEM,14,247,6,5.67,agree,Cunningham 2009 Table 3 (No. and %),14/247,10.0,E6201 GEM,yes,,no
+anaemia,Cunningham,GEM-CAP,9,251,4,3.59,agree,Cunningham 2009 Table 3 (No. and %),9/251,10.0,E6201 GEM,yes,,no
+neutropenia,Cunningham,GEM,54,247,22,21.86,agree,Cunningham 2009 Table 3 (No. and %),54/247,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+neutropenia,Cunningham,GEM-CAP,87,251,35,34.66,agree,Cunningham 2009 Table 3 (No. and %),87/251,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+thrombocytopenia,Cunningham,GEM,14,247,6,5.67,agree,Cunningham 2009 Table 3 (No. and %),14/247,15.59,GIP-1 GP,yes,,no
+thrombocytopenia,Cunningham,GEM-CAP,28,251,11,11.16,agree,Cunningham 2009 Table 3 (No. and %),28/251,15.59,GIP-1 GP,yes,,no
+fever,Cunningham,GEM,6,247,2,2.43,agree,Cunningham 2009 Table 3 (No. and %),cell '6294' = 6 (2) / 9 (4); 6/247,3.59,Cunningham GEM-CAP,no,,no
+fever,Cunningham,GEM-CAP,9,251,4,3.59,agree,Cunningham 2009 Table 3 (No. and %),9/251,3.59,Cunningham GEM-CAP,no,,no
+nausea,Cunningham,GEM,15,247,6,6.07,agree,Cunningham 2009 Table 3 (No. and %),15/247,16.0,E6201 GEMOX,yes,-0.04802,no
+nausea,Cunningham,GEM-CAP,17,251,7,6.77,agree,Cunningham 2009 Table 3 (No. and %),17/251,16.0,E6201 GEMOX,yes,-0.04802,no
+vomiting,Cunningham,GEM,14,247,6,5.67,agree,Cunningham 2009 Table 3 (No. and %),14/247,16.0,E6201 GEMOX,yes,-0.04802,no
+vomiting,Cunningham,GEM-CAP,15,251,6,5.98,agree,Cunningham 2009 Table 3 (No. and %),15/251,16.0,E6201 GEMOX,yes,-0.04802,no
+fatigue (lethargy),Cunningham,GEM,51,247,21,20.65,agree,Cunningham 2009 Table 3 (No. and %),51/247,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+fatigue (lethargy),Cunningham,GEM-CAP,53,251,21,21.12,agree,Cunningham 2009 Table 3 (No. and %),53/251,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+diarrhoea,Cunningham,GEM,11,247,4,4.45,agree,Cunningham 2009 Table 3 (No. and %),11/247,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+diarrhoea,Cunningham,GEM-CAP,12,251,5,4.78,agree,Cunningham 2009 Table 3 (No. and %),12/251,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+stomatitis,Cunningham,GEM,2,247,1,0.81,agree,Cunningham 2009 Table 3 (No. and %),cell '2162' = 2 (1) / 6 (2); text: comparable between arms,2.39,Cunningham GEM-CAP,no,,no
+stomatitis,Cunningham,GEM-CAP,6,251,2,2.39,agree,Cunningham 2009 Table 3 (No. and %),6/251,2.39,Cunningham GEM-CAP,no,,no
+hand-foot syndrome,Cunningham,GEM,0,247,0,0.0,agree,Cunningham 2009 Table 3 (No. and %),0/247,3.98,Cunningham GEM-CAP,no,,yes
+hand-foot syndrome,Cunningham,GEM-CAP,10,251,4,3.98,agree,Cunningham 2009 Table 3 (No. and %),10/251; text: only 4%,3.98,Cunningham GEM-CAP,no,,yes
+diarrhoea,PA.3,GEM,,280,2,2,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+diarrhoea,PA.3,GEM-ERL,,282,6,6,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+fatigue (lethargy),PA.3,GEM,,280,15,15,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+fatigue (lethargy),PA.3,GEM-ERL,,282,15,15,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+infection,PA.3,GEM,,280,16,16,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2 'Infection (any)',17.0,PA.3 GEM-ERL,yes,,no
+infection,PA.3,GEM-ERL,,282,17,17,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2 'Infection (any)',17.0,PA.3 GEM-ERL,yes,,no
+rash,PA.3,GEM,,280,1,1,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,6.0,PA.3 GEM-ERL,yes,-0.03248,yes
+rash,PA.3,GEM-ERL,,282,6,6,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,6.0,PA.3 GEM-ERL,yes,-0.03248,yes
+stomatitis,PA.3,GEM,,280,0,0,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2,2.39,Cunningham GEM-CAP,no,,no
+stomatitis,PA.3,GEM-ERL,,282,0.5,0.5,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Table 2 '<1' (coded 0.5),2.39,Cunningham GEM-CAP,no,,no
+neutropenia,PA.3,GEM,,280,27,27,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text p.1962,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+neutropenia,PA.3,GEM-ERL,,282,24,24,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text p.1962,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+thrombocytopenia,PA.3,GEM,,280,11,11,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text p.1962,15.59,GIP-1 GP,yes,,no
+thrombocytopenia,PA.3,GEM-ERL,,282,10,10,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text p.1962,15.59,GIP-1 GP,yes,,no
+AST/ALT/bilirubin elevation,PA.3,GEM,,280,8,8,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text: grade >=3 AST,11.0,PA.3 GEM-ERL,yes,,no
+AST/ALT/bilirubin elevation,PA.3,GEM-ERL,,282,11,11,agree,Moore 2007 Table 2 (grade 3/4 %) and Results text,Results text: grade >=3 AST,11.0,PA.3 GEM-ERL,yes,,no
+anaemia,E6201,GEM,,264,10,10,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),haemoglobin 8 + 2,10.0,E6201 GEM,yes,,no
+anaemia,E6201,GEMOX,,263,5.5,5.5,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),haemoglobin 5 + <1,10.0,E6201 GEM,yes,,no
+leukopenia,E6201,GEM,,264,16,16,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),15 + 1,16.0,E6201 GEM,yes,,no
+leukopenia,E6201,GEMOX,,263,12,12,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),11 + 1,16.0,E6201 GEM,yes,,no
+neutropenia,E6201,GEM,,264,33,33,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),19 + 14,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+neutropenia,E6201,GEMOX,,263,22,22,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),11 + 11,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+thrombocytopenia,E6201,GEM,,264,13,13,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),platelets 12 + 1,15.59,GIP-1 GP,yes,,no
+thrombocytopenia,E6201,GEMOX,,263,11,11,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),platelets 10 + 1,15.59,GIP-1 GP,yes,,no
+fatigue (lethargy),E6201,GEM,,264,19,19,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),18 + 1,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+fatigue (lethargy),E6201,GEMOX,,263,17,17,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),15 + 2,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+anorexia,E6201,GEM,,264,8,8,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),8 + -,8.0,E6201 GEM,yes,,no
+anorexia,E6201,GEMOX,,263,7.5,7.5,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),7 + <1,8.0,E6201 GEM,yes,,no
+dehydration,E6201,GEM,,264,5,5,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),5 + -,5.0,E6201 GEM,yes,,no
+dehydration,E6201,GEMOX,,263,4,4,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),4 + -,5.0,E6201 GEM,yes,,no
+diarrhoea,E6201,GEM,,264,3.5,3.5,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),3 + <1,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+diarrhoea,E6201,GEMOX,,263,6,6,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),6 + -,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+nausea and vomiting,E6201,GEM,,264,7,7,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),7 + -,16.0,E6201 GEMOX,yes,-0.04802,no
+nausea and vomiting,E6201,GEMOX,,263,16,16,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),15 + 1,16.0,E6201 GEMOX,yes,-0.04802,no
+infection,E6201,GEM,,264,1.5,1.5,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),infection with grade 3-4 neutropenia 1 + <1,17.0,PA.3 GEM-ERL,yes,,no
+infection,E6201,GEMOX,,263,1,1,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),<1 + <1,17.0,PA.3 GEM-ERL,yes,,no
+AST/ALT/bilirubin elevation,E6201,GEM,,264,8,8,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),AST 3 + -; bilirubin 6 + 2 (larger of the two),11.0,PA.3 GEM-ERL,yes,,no
+AST/ALT/bilirubin elevation,E6201,GEMOX,,263,7,7,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),AST 5 + <1; bilirubin 5 + 2 (larger),11.0,PA.3 GEM-ERL,yes,,no
+sensory neuropathy,E6201,GEM,,264,0,0,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),0 + -,25.0,E6201 GEMOX,yes,,yes
+sensory neuropathy,E6201,GEMOX,,263,25,25,agree,Poplin 2009 Table 3 (grade 3 % + grade 4 %),25 + - (text p.3781: grade 3 in 10%),25.0,E6201 GEMOX,yes,,yes
+anaemia,GIP-1,GEM,2,189,1,1.06,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),2 + 0; text: grade 3 5% v 1%,10.0,E6201 GEM,yes,,no
+anaemia,GIP-1,GP,9,186,5,4.84,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),9 + 0 = 4.8%,10.0,E6201 GEM,yes,,no
+leukopenia,GIP-1,GEM,8,189,4,4.23,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),6 + 2,16.0,E6201 GEM,yes,,no
+leukopenia,GIP-1,GP,14,186,7.5,7.53,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),13 + 1,16.0,E6201 GEM,yes,,no
+neutropenia,GIP-1,GEM,26,189,14,13.76,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),22 + 4; text 14%,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+neutropenia,GIP-1,GP,46,186,25,24.73,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),35 + 11; text 25%,34.66,Cunningham GEM-CAP,yes,-0.08973,yes
+thrombocytopenia,GIP-1,GEM,10,189,5,5.29,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),10 + 0; text 5%,15.59,GIP-1 GP,yes,,no
+thrombocytopenia,GIP-1,GP,29,186,16,15.59,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),22 + 7; text 16%,15.59,GIP-1 GP,yes,,no
+fatigue (lethargy),GIP-1,GEM,6,189,3,3.17,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),6 + 0,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+fatigue (lethargy),GIP-1,GP,10,186,5,5.38,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),10 + 0,21.12,Cunningham GEM-CAP,yes,-0.07346,yes
+anorexia,GIP-1,GEM,1,189,0.5,0.53,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),1 + 0,8.0,E6201 GEM,yes,,no
+anorexia,GIP-1,GP,4,186,2,2.15,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),4 + 0,8.0,E6201 GEM,yes,,no
+nausea,GIP-1,GEM,2,189,1,1.06,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),2 + 0,16.0,E6201 GEMOX,yes,-0.04802,no
+nausea,GIP-1,GP,5,186,3,2.69,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),5 + 0,16.0,E6201 GEMOX,yes,-0.04802,no
+vomiting,GIP-1,GEM,1,189,0.5,0.53,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),1 + 0,16.0,E6201 GEMOX,yes,-0.04802,no
+vomiting,GIP-1,GP,5,186,3,2.69,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),5 + 0,16.0,E6201 GEMOX,yes,-0.04802,no
+diarrhoea,GIP-1,GEM,3,189,2,1.59,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),3 + 0,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+diarrhoea,GIP-1,GP,1,186,0.5,0.54,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),0 + 1,6.0,PA.3 GEM-ERL,yes,-0.0468,yes
+stomatitis,GIP-1,GEM,0,189,0,0.0,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),-,2.39,Cunningham GEM-CAP,no,,no
+stomatitis,GIP-1,GP,2,186,1,1.08,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),2 + 0,2.39,Cunningham GEM-CAP,no,,no
+AST/ALT/bilirubin elevation,GIP-1,GEM,14,189,7,7.41,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),liver 10 + 4,11.0,PA.3 GEM-ERL,yes,,no
+AST/ALT/bilirubin elevation,GIP-1,GP,10,186,5,5.38,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),liver 7 + 3,11.0,PA.3 GEM-ERL,yes,,no
+sensory neuropathy,GIP-1,GEM,0,189,0,0.0,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),-,25.0,E6201 GEMOX,yes,,yes
+sensory neuropathy,GIP-1,GP,2,186,1,1.08,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),2 + 0,25.0,E6201 GEMOX,yes,,yes
+other (heterogeneous),GIP-1,GEM,12,189,6,6.35,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),"7 + 3 + 2 grade 5 (hyperglycaemia, hypokalaemia, stroke, GI bleeding)",6.35,GIP-1 GEM,yes,,no
+other (heterogeneous),GIP-1,GP,9,186,5,4.84,agree,Colucci 2010 Table 3 (No. grade 3 + grade 4 [+5]),6 + 1 + 2 grade 5,6.35,GIP-1 GEM,yes,,no

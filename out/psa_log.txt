@@ -1,0 +1,1 @@
+N=5000 seed=20260922 run 31.9 s; registry patients/yr=170.000; Npop_reg=801.91; Npop_upper=4780.20

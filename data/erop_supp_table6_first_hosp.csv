@@ -1,0 +1,99 @@
+row,regimen,frequency,percent_printed
+1,Abiraterone,1,0.05
+2,Abiraterone + Degarelix,1,0.05
+3,Bevacizumab + Doxorubicin,1,0.05
+4,Bevacizumab + Irinotecan + Oxaliplatin,1,0.05
+5,Vinblastine + Gemcitabine,1,0.05
+6,Vincristine + Dacarbazine + Doxorubicin,1,0.05
+7,Vincristine + Rituximab + Cyclophosphamide,1,0.05
+8,Gemcitabine + Denozumab,1,0.05
+9,Gemcitabine + Denozumab + Oxaliplatin,1,0.05
+10,Gemcitabine + Disodium folinate (sodium folinate),1,0.05
+11,Gemcitabine + Irinotecan,1,0.05
+12,Gemcitabine + Irinotecan + Oxaliplatin,1,0.05
+13,Gemcitabine + Methotrexate + Oxaliplatin,1,0.05
+14,Gemcitabine + Paclitaxel + Cisplatin,1,0.05
+15,Gemcitabine + Fluorouracil + Cisplatin,1,0.05
+16,Dacarbazine + Doxorubicin + Fluorouracil,1,0.05
+17,Dacarbazine + Cyclophosphamide,1,0.05
+18,Disodium folinate + Docetaxel + Cisplatin,1,0.05
+19,Disodium folinate + Methotrexate + Fluorouracil,1,0.05
+20,Disodium folinate + Oxaliplatin + Pazopanib + Paclitaxel,1,0.05
+21,Disodium folinate + Irinotecan,1,0.05
+22,Disodium folinate + Irinotecan + Oxaliplatin,1,0.05
+23,Disodium folinate + Irinotecan + Oxaliplatin + Fluorouracil,1,0.05
+24,Disodium Folinate + Methotrexate,1,0.05
+25,Doxorubicin (pegylated),1,0.05
+26,Doxorubicin + Interferon alpha 2b,1,0.05
+27,Doxorubicin + Irinotecan,1,0.05
+28,Doxorubicin + Cyclophosphamide + Cisplatin,1,0.05
+29,Docetaxel + Calcium Folinate + Oxaliplatin + Fluorouracil,1,0.05
+30,Docetaxel + Cisplatin,1,0.05
+31,Interferon Alpha 2b,1,0.05
+32,Irinotecan + Calcium Folinate + Fluorouracil,1,0.05
+33,Irinotecan + Capecitabine,1,0.05
+34,Irinotecan + Capecitabine + Oxaliplatin,1,0.05
+35,Cabazitaxel,1,0.05
+36,Calcium Folinate + Oxaliplatin,1,0.05
+37,Calcium Folinate + Oxaliplatin + Fluorouracil,1,0.05
+38,Calcium Folinate + Fluorouracil + Etoposide,1,0.05
+39,Capecitabine + Cisplatin,1,0.05
+40,Carboplatin + Cyclophosphamide,1,0.05
+41,Methotrexate,1,0.05
+42,Methotrexate + Cyclophosphamide,1,0.05
+43,Methotrexate + Cisplatin,1,0.05
+44,Pemetrexed + Cisplatin,1,0.05
+45,Rituximab + Cyclophosphamide,1,0.05
+46,Fluorouracil + Etoposide,1,0.05
+47,Cyclophosphamide + Epirubicin,1,0.05
+48,Bevacizumab,2,0.09
+49,Gemcitabine + Doxorubicin,2,0.09
+50,Gemcitabine + Doxorubicin + Oxaliplatin,2,0.09
+51,Gemcitabine + Oxaliplatin + Cisplatin,2,0.09
+52,Gemcitabine + Erlotinib,2,0.09
+53,Dacarbazine + Doxorubicin,2,0.09
+54,Disodium folinate + Irinotecan + Fluorouracil,2,0.09
+55,Disodium folinate + Fluorouracil,2,0.09
+56,Doxorubicin + Cisplatin,2,0.09
+57,Docetaxel + Carboplatin,2,0.09
+58,Irinotecan + Calcium Folinate + Oxaliplatin + Fluorouracil,2,0.09
+59,Carboplatin + Etoposide,2,0.09
+60,Pazopanib,2,0.09
+61,Etoposide,2,0.09
+62,Gemcitabine + Tegafur,3,0.14
+63,Disodium folinate + Fluorouracil,3,0.14
+64,Capecitabine + Oxaliplatin,3,0.14
+65,Cisplatin + Etoposide,3,0.14
+66,Disodium Folinate + Oxaliplatin,4,0.19
+67,Doxorubicin + Fluorouracil,4,0.19
+68,Doxorubicin + Cyclophosphamide,4,0.19
+69,Calcium Folinate + Fluorouracil,4,0.19
+70,Carboplatin,5,0.23
+71,Gemcitabine + Paclitaxel,6,0.28
+72,Cyclophosphamide,6,0.28
+73,Disodium folinate + Irinotecan,7,0.32
+74,Irinotecan + Fluorouracil,7,0.32
+75,Doxorubicin,8,0.37
+76,Gemcitabine + Docetaxel,9,0.42
+77,Tegafur,9,0.42
+78,Disodium folinate + Oxaliplatin + Fluorouracil,10,0.46
+79,Docetaxel,10,0.46
+80,Gemcitabine + Capecitabine,11,0.51
+81,Disodium folinate + Irinotecan + Oxaliplatin + Fluorouracil,12,0.56
+82,Irinotecan,13,0.60
+83,Fluorouracil + Cisplatin,13,0.60
+84,Disodium folinate + Oxaliplatin,15,0.70
+85,Everolimus,15,0.70
+86,Capecitabine,20,0.93
+87,Gemcitabine + Carboplatin,26,1.21
+88,Disodium folinate + Irinotecan + Oxaliplatin,30,1.39
+89,Gemcitabine + Fluorouracil,39,1.81
+90,Irinotecan + Oxaliplatin,39,1.81
+91,Oxaliplatin + Fluorouracil,48,2.23
+92,Irinotecan + Oxaliplatin + Fluorouracil,51,2.37
+93,Cisplatin,60,2.78
+94,Fluorouracil,113,5.24
+95,Oxaliplatin,123,5.71
+96,Gemcitabine + Cisplatin,203,9.42
+97,Gemcitabine + Oxaliplatin,339,15.73
+98,Gemcitabine,805,37.35

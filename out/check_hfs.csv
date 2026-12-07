@@ -1,0 +1,11 @@
+"analysis","strategy","cost","qaly","status","optimal_075","icer_cap_vs_gem_usd"
+"base (DV-49: no hand-foot syndrome)","GEM",2587744.99750119,0.526967323169018,"on frontier","GEM",18727.4467714507
+"base (DV-49: no hand-foot syndrome)","GEM-CAP",3290043.93642456,0.60521187985965,"on frontier","GEM",18727.4467714507
+"base (DV-49: no hand-foot syndrome)","GEMOX",4658059.1039668,0.596495541800435,"dominated","GEM",18727.4467714507
+"base (DV-49: no hand-foot syndrome)","GP",3267173.89473776,0.534314985870314,"extendedly dominated","GEM",18727.4467714507
+"base (DV-49: no hand-foot syndrome)","GEM-ERL",5682249.83140462,0.63571445904366,"on frontier","GEM",18727.4467714507
+"hand-foot syndrome added (GEM-CAP 4.0%, du -0.116)","GEM",2587744.99750119,0.526967323169018,"on frontier","GEM",18888.8646749606
+"hand-foot syndrome added (GEM-CAP 4.0%, du -0.116)","GEM-CAP",3293682.13802456,0.604945103678952,"on frontier","GEM",18888.8646749606
+"hand-foot syndrome added (GEM-CAP 4.0%, du -0.116)","GEMOX",4658059.1039668,0.596495541800435,"dominated","GEM",18888.8646749606
+"hand-foot syndrome added (GEM-CAP 4.0%, du -0.116)","GP",3267173.89473776,0.534314985870314,"extendedly dominated","GEM",18888.8646749606
+"hand-foot syndrome added (GEM-CAP 4.0%, du -0.116)","GEM-ERL",5682249.83140462,0.63571445904366,"on frontier","GEM",18888.8646749606

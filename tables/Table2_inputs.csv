@@ -1,0 +1,30 @@
+Parameter,Base value,Range / SE,Distribution (PSA),Source,Source type
+"Start age, y",64.5,—,fixed,"Biniyazova 2025 (Cancers), Table 1",R
+"Male, proportion",0.499,—,fixed,"Biniyazova 2025 (Cancers), Table 1",R
+"OS HR, GEM-CAP vs GEM",0.859,0.723–1.019,lognormal (SE on log scale),"Cunningham 2009, Fig 4",P
+"PFS HR, GEM-CAP vs GEM",0.780,0.660–0.930,lognormal (SE on log scale),Cunningham 2009,P
+"OS HR, GEMOX vs GEM",0.868,0.751–1.002,lognormal (SE on log scale),Pooled: Louvet 2005; Poplin 2009,D; P
+"PFS HR, GEMOX vs GEM",0.833,0.720–0.963,lognormal (SE on log scale),Pooled: Louvet 2005; Poplin 2009,D; P
+"OS HR, GP vs GEM",0.993,0.836–1.179,lognormal (SE on log scale),Pooled: Heinemann 2006; Colucci 2010,D; P
+"PFS HR, GP vs GEM",0.894,0.759–1.053,lognormal (SE on log scale),Pooled: Heinemann 2006; Colucci 2010,D; P
+"OS HR, GEM-ERL vs GEM (100 mg)",0.810,0.670–0.980,lognormal (SE on log scale),"Moore 2007 (PA.3), 100-mg cohort",P
+"PFS HR, GEM-ERL vs GEM",0.770,0.640–0.920,lognormal (SE on log scale),Moore 2007 (PA.3),P
+"Utility, progression-free",0.810,SE 0.0133,"beta(702.82, 164.86)",Romanus 2012,P
+"Utility, progressed",0.730,SE 0.0250,"beta(230.19, 85.14)",Romanus 2012,P
+"Chemotherapy scheme cost per cycle, GEM (ХТ.2024.203), KZT","33,418.97",whole vials (scenario S4),fixed,"ДСМ-291 Annex 52 (code); Order No. 76, Annex 1 to Annex 9 of ДСМ-170 (cost)",O
+"Chemotherapy scheme cost per cycle, GEM-CAP (ХТ.2024.68), KZT","33,418.97",whole vials (scenario S4),fixed,"ДСМ-291 Annex 52 (code); Order No. 76, Annex 1 to Annex 9 of ДСМ-170 (cost)",O
+"Chemotherapy scheme cost per cycle, GEMOX (ХТ.2024.69), KZT","23,800.68",whole vials (scenario S4),fixed,"ДСМ-291 Annex 52 (code); Order No. 76, Annex 1 to Annex 9 of ДСМ-170 (cost)",O
+"Chemotherapy scheme cost per cycle, GP (ХТ.2024.73), KZT","26,720.01",whole vials (scenario S4),fixed,"ДСМ-291 Annex 52 (code); Order No. 76, Annex 1 to Annex 9 of ДСМ-170 (cost)",O
+"Chemotherapy scheme cost per cycle, GEM-ERL (ХТ.2024.208), KZT","33,418.97",whole vials (scenario S4),fixed,"ДСМ-291 Annex 52 (code); Order No. 76, Annex 1 to Annex 9 of ДСМ-170 (cost)",O
+"Capecitabine 500 mg tablet, KZT",226.47,—,fixed,"Order ҚР ДСМ-96, row 416",O
+"Erlotinib 100 mg tablet, KZT","11,787.15","2,946.79–11,787.15",fixed,"Order ҚР ДСМ-96, row 1104",O
+"KZG R01A inpatient case per cycle, KZT","227,378.83","day hospital 90,955.04 (scenario S2)",gamma (CV 0.10),"ДСМ-170 Annex 9, row 1 (Order No. 76 of 10.07.2026, Annex 6); inpatient setting assumed",O; A
+Paid KZG cases per cycle,1,0.5–2 (DSA); 1 per administration day in day hospital (scenario S3); registry hospitalisations (scenario S5a),fixed,"Treated case = one admission (ДСМ-309 as amended by ДСМ-85; ДСМ-291 paragraphs 132, 135, 142); one admission per cycle assumed",O; A
+Time on treatment,Until progression,"Trial means, days (scenario S5b): GEM 87, GEMOX 79, GP 108; GEM-CAP and GEM-ERL as GEM; scenario S5b2: GEM-CAP 111, GEM-ERL 112",fixed,"Poplin 2009 (GEM, GEMOX); GP: Heinemann 2006 ratio of treatment durations; GEM-CAP and GEM-ERL equal to GEM (S5b) or proportional to their modelled time on treatment (S5b2) (assumption)",P; D; A
+GEMOX cycle length,2 weeks,4 weeks (scenario S5c),fixed,KP RK-2023 option with oxaliplatin day 2 every 2 weeks (Louvet 2005; Poplin 2009); 4-weekly option in scenario S5c,AD
+"KZG cases in the GEM induction cycle (GEM, GEM-ERL)",2,1–2,fixed,Authors' assumption,A
+"Extra R01A day case per cycle for oral drug dispensing (GEM-CAP, GEM-ERL)",0,0–1,fixed,Authors' assumption (paragraph 138-1 of ДСМ-291),A
+"Grade 3–4 adverse event, KZT (R01A day-hospital case)","90,955.04","90,955.04–227,378.83",gamma (CV 0.25),"ДСМ-170 Annex 9, row 1, day hospital (Order No. 76)",O; A
+"Second-line course, KZT","424,127.33","212,063.67–636,190.99",gamma (CV 0.25),"Pre-reform G01C day-hospital tariff as proxy (ДСМ-170 ed. No. 176, Annex 9)",A
+"Threshold, US$/QALY (0.75 × GDP per capita)","10,833",0.58×–3× GDP per capita,fixed,Kostyuk 2026 (threshold and the GDP per capita it uses),P
+"Exchange rate, KZT per US$",479.28,448.44–521.37,fixed,"National Bank of Kazakhstan: mean of daily official rates, January 1–September 22, 2026 (range: spot rate on September 22, 2026, to 2025 mean)",O

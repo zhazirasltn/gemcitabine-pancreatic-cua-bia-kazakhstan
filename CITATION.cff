@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+title: "Cost-Utility and Budget Impact of Gemcitabine-Based First-Line Chemotherapy for Advanced Pancreatic Cancer in Kazakhstan: A Registry-Informed Analysis — model code and data"
+version: 2.0.0
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24912753"
+license: MIT
+authors:
+  - family-names: Kaliyeva
+    given-names: Sholpan
+    orcid: "https://orcid.org/0000-0003-1252-8657"
+    affiliation: "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan"
+  - family-names: Sultan
+    given-names: Zhazira
+    orcid: "https://orcid.org/0009-0000-5796-0115"
+    affiliation: "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan"
+  - family-names: Kabildina
+    given-names: Nailya
+    orcid: "https://orcid.org/0000-0002-5616-1829"
+    affiliation: "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan"
+  - family-names: Syzdikova
+    given-names: Zhanna
+    orcid: "https://orcid.org/0000-0001-7826-1647"
+    affiliation: "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan"
+  - family-names: Akhmediya
+    given-names: Riza
+    orcid: "https://orcid.org/0009-0007-8559-7924"
+    affiliation: "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan"
+repository-code: "https://github.com/zhazirasltn/gemcitabine-pancreatic-cua-bia-kazakhstan"
+keywords:
+  - "budget impact analysis"
+  - "cost-utility analysis"
+  - "diagnosis-related groups"
+  - "gemcitabine"
+  - "Kazakhstan"
+  - "pancreatic neoplasms"

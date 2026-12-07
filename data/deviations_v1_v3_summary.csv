@@ -1,0 +1,27 @@
+no,date,item,change,status
+DV-1,20 Sep 2026,Scenario S8 (capecitabine dose),Replaced by a body-surface-area scenario (1.5–2.0 m²) because both capecitabine doses round to the same number of tablets,Applied
+DV-2,20 Sep 2026,Baseline curve,Baseline OS and PFS from the gemcitabine arm of Cunningham 2009 (numbers at risk published) instead of PA.3; PA.3 baseline kept as a scenario,Applied
+DV-3,20 Sep 2026,Labels,Interim label for sources not yet read in full text,Applied (labels only)
+DV-4,20 Sep 2026,Double extraction,Second extraction pass recorded in the extraction log,Applied
+DV-5,20 Sep 2026,Literature search,Documented targeted search instead of systematic search (database access constraints),Applied; limitation
+DV-6,20 Sep 2026,Survival software,IPD reconstruction and distribution fitting in Python (Guyot port; flexsurv parameterisations); refitted in R,Applied
+DV-7,20 Sep 2026,PA.3 reconstruction,Event totals and censoring assumptions for PA.3 (used only for validation and a scenario),Applied
+DV-8,22 Sep 2026,Model software,Model hand-coded in base R,Applied
+DV-9,22 Sep 2026,Background mortality,WHO GHO life table for Kazakhstan used as proxy for national tables,Applied
+DV-10,22 Sep 2026,GEM-CAP OS HR,Exact published log HR used instead of the rounded HR,Applied
+DV-11,22 Sep 2026,Cost timing,Rules for timing of dose-related state-based and one-off costs stated,Applied
+DV-12,22 Sep 2026,Progression rule,Every exit from progression-free counted as progression (base); alternative rule as scenario,Applied
+DV-13,22 Sep 2026,Costing approach,All-inclusive KZG case per course (pre-reform); superseded by DV-33,Superseded
+DV-14,22 Sep 2026,Threshold conversion,Exchange rate from National Bank of Kazakhstan; additional thresholds 1× and 3× GDP per capita,Applied
+DV-15,22 Sep 2026,Scenarios S8 S9 S11,Implementation details; FOLFIRINOX scenario later removed (DV-20),Superseded in part
+DV-16,22 Sep 2026,PSA distributions,Ceiling prices body surface area and schedules fixed; coefficients of variation for tariffs and resources stated,Applied
+DV-17,22 Sep 2026,Budget impact,Per-100-patient illustration; superseded by registry-based worlds (DV-26 and DV-32),Superseded
+DV-18,22 Sep 2026,Formatting,Figure fonts and scenario PSA subsets,Applied
+DV-19,26 Sep 2026,Manuscript specification,Adapted to the journal guide for authors (abstract length; AMA style; no line numbers; six display items),Applied
+DV-20,30 Sep 2026,Framing,Neutral cost-utility framing; target journal Value in Health Regional Issues,Applied
+DV-21,30 Sep 2026,Digitisation figure,Published Kaplan–Meier figures not reproduced; own digitised data shown instead,Applied
+DV-22,2 Oct 2026,Cross-implementation check,Independent spreadsheet check follows the base-case progression rule,Applied
+DV-23,2 Oct 2026,Anonymised files,Title page separated from the anonymised manuscript,Applied
+DV-24,2 Oct 2026,Base-case decisions,Costing approach and progression rule confirmed by the authors (costing superseded by DV-33),Superseded in part
+DV-25,7 Oct 2026,Decision problem,Comparators selected by explicit criteria from KP RK-2023 (superseded by DV-27),Superseded
+DV-26,7 Oct 2026,Strategies and budget impact,GEMOX added; budget impact rebuilt on the registry mix (extended by DV-27 and DV-32),Superseded in part

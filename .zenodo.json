@@ -1,0 +1,42 @@
+{
+  "title": "Cost-Utility and Budget Impact of Gemcitabine-Based First-Line Chemotherapy for Advanced Pancreatic Cancer in Kazakhstan: A Registry-Informed Analysis — model code and data",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "name": "Kaliyeva, Sholpan",
+      "affiliation": "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan",
+      "orcid": "0000-0003-1252-8657"
+    },
+    {
+      "name": "Sultan, Zhazira",
+      "affiliation": "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan",
+      "orcid": "0009-0000-5796-0115"
+    },
+    {
+      "name": "Kabildina, Nailya",
+      "affiliation": "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan",
+      "orcid": "0000-0002-5616-1829"
+    },
+    {
+      "name": "Syzdikova, Zhanna",
+      "affiliation": "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan",
+      "orcid": "0000-0001-7826-1647"
+    },
+    {
+      "name": "Akhmediya, Riza",
+      "affiliation": "Karaganda Medical University named after Petr Pospelov, Karaganda, Kazakhstan",
+      "orcid": "0009-0007-8559-7924"
+    }
+  ],
+  "description": "Partitioned survival model in base R with a budget impact analysis for five first-line gemcitabine-based regimens for advanced pancreatic cancer in Kazakhstan: gemcitabine alone and with capecitabine, oxaliplatin, cisplatin or erlotinib. Costs follow the payment rules in force from 1 July 2026 (one paid clinical-cost-group case per cycle plus the official chemotherapy scheme cost and oral drugs at ceiling prices); regimen use comes from published national registry counts. The release contains all inputs with their sources, the code, every output file and the tables and figures of the paper, reproducible with one command. It supersedes v1.0.1, a three-strategy analysis.",
+  "keywords": [
+    "budget impact analysis",
+    "cost-utility analysis",
+    "diagnosis-related groups",
+    "gemcitabine",
+    "Kazakhstan",
+    "pancreatic neoplasms"
+  ],
+  "license": "MIT"
+}

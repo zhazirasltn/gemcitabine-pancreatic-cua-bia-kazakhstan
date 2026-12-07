@@ -1,0 +1,6 @@
+"source","median_os_years","os_5y"
+"Model GEM (base case)",0.517618059836448,0.000598459458904786
+"Model current-practice mix (base case)",0.532628829982008,0.000863780498119783
+"Model current-practice mix (S10 real-world survival)",0.338703068084328,2.34303479093657e-06
+"Registry: non-resected hospitalised (Sci Rep 2026)",0.33,0.112
+"Registry: all incident cases (Cancers 2025)",0.238333333333333,0.109

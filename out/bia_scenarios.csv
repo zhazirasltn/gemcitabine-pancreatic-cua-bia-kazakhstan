@@ -1,0 +1,28 @@
+"scenario","world","net_vs_A_kzt","qaly_vs_A","net_health_benefit_vs_A"
+"Base","B. GP to GEM and GEMOX to GEM-CAP",-368494552.26311,0.753977063854791,71.7269540111809
+"Base","C. GP to GEM only",-82759344.0744247,-0.834261992789322,15.1053956849071
+"Base","D. GEMOX to GEM-CAP only",-285735208.188685,1.58823905664411,56.6215583262738
+"Annual patients x2 (registry under-capture)","B. GP to GEM and GEMOX to GEM-CAP",-736989104.526219,1.50795412770958,143.453908022362
+"Annual patients x2 (registry under-capture)","C. GP to GEM only",-165518688.148849,-1.66852398557864,30.2107913698142
+"Annual patients x2 (registry under-capture)","D. GEMOX to GEM-CAP only",-571470416.37737,3.17647811328823,113.243116652548
+"Pre-reform payment (G01C inpatient, drug inside)","B. GP to GEM and GEMOX to GEM-CAP",-718413270.124949,0.753977063854791,139.122178563955
+"Pre-reform payment (G01C inpatient, drug inside)","C. GP to GEM only",-154169705.730287,-0.834261992789322,28.8592108240329
+"Pre-reform payment (G01C inpatient, drug inside)","D. GEMOX to GEM-CAP only",-564243564.394662,1.58823905664411,110.262967739922
+"Day-hospital R01A case","B. GP to GEM and GEMOX to GEM-CAP",-132509902.304543,0.753977063854791,26.2757173007031
+"Day-hospital R01A case","C. GP to GEM only",-34536070.6190906,-0.834261992789322,5.8174720120863
+"Day-hospital R01A case","D. GEMOX to GEM-CAP only",-97973831.6854529,1.58823905664411,20.4582452886168
+"Day hospital, one case per administration day (S3)","B. GP to GEM and GEMOX to GEM-CAP",202178335.386607,0.753977063854791,-38.1860784906082
+"Day hospital, one case per administration day (S3)","C. GP to GEM only",13440485.90764,-0.834261992789322,-3.42293336018226
+"Day hospital, one case per administration day (S3)","D. GEMOX to GEM-CAP only",188737849.478967,1.58823905664411,-34.7631451304258
+"Cases per patient = registry hospitalisations (S5a)","B. GP to GEM and GEMOX to GEM-CAP",10483039.3539543,0.753977063854791,-1.26508266399399
+"Cases per patient = registry hospitalisations (S5a)","C. GP to GEM only",-4870587.79890776,-0.834261992789322,0.103825459111427
+"Cases per patient = registry hospitalisations (S5a)","D. GEMOX to GEM-CAP only",15353627.1528621,1.58823905664411,-1.36890812310542
+"Time on treatment from trials (S5b)","B. GP to GEM and GEMOX to GEM-CAP",-171356961.101377,0.753977063854791,33.7577584639345
+"Time on treatment from trials (S5b)","C. GP to GEM only",-61328514.7360842,-0.834261992789322,10.977764089675
+"Time on treatment from trials (S5b)","D. GEMOX to GEM-CAP only",-110028446.365293,1.58823905664411,22.7799943742595
+"Time on treatment from trials, GEM-CAP and GEM-ERL proportional (S5b2)","B. GP to GEM and GEMOX to GEM-CAP",-129068134.674196,0.753977063854791,25.6128242044917
+"Time on treatment from trials, GEM-CAP and GEM-ERL proportional (S5b2)","C. GP to GEM only",-61328514.7360842,-0.834261992789322,10.977764089675
+"Time on treatment from trials, GEM-CAP and GEM-ERL proportional (S5b2)","D. GEMOX to GEM-CAP only",-67739619.9381113,1.58823905664411,14.6350601148167
+"GEMOX KP RK option (a), every 4 weeks (S5c)","B. GP to GEM and GEMOX to GEM-CAP",-48401268.5226135,0.753977063854791,10.0761830340099
+"GEMOX KP RK option (a), every 4 weeks (S5c)","C. GP to GEM only",-82759344.0744247,-0.834261992789322,15.1053956849071
+"GEMOX KP RK option (a), every 4 weeks (S5c)","D. GEMOX to GEM-CAP only",34358075.5518112,1.58823905664411,-5.0292126508972

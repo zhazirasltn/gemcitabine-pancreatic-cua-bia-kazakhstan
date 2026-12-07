@@ -1,0 +1,38 @@
+key,value,label,source
+reg_years,2016–2023,[REG],Biniyazova 2026 Sci Rep (Methods: study sample)
+reg_missing_regimen_pct,33,[REG],"Biniyazova 2026 Sci Rep, Methods: 'Information on the types of chemotherapy was missing for 33%'"
+reg_hosp_n,"4,628",[REG],"Biniyazova 2026 Sci Rep, Results: 4628 patients hospitalised 2016-2023"
+reg_chemo_first_pct,27,[REG],"Biniyazova 2026 Sci Rep, Table 2: chemotherapy 27% of incident hospitalisations"
+reg_folfirinox_n,16,[REG],"Biniyazova 2026 Sci Rep, Results: FOLFIRINOX in 16 cases (0.74%)"
+can_cases,"11,934",[REG],"Biniyazova 2025 Cancers, section 3.1: cases 2014-2023"
+can_inc_2014,5.9,[REG],"Biniyazova 2025 Cancers: crude incidence per 100,000, 2014"
+can_inc_2023,6.9,[REG],"Biniyazova 2025 Cancers: crude incidence per 100,000, 2023"
+can_stage34_pct,74.3,[DERIV],"Biniyazova 2025 Cancers, Table 1: stage III 37.8% + stage IV 36.5%"
+can_median_months,2.86,[REG],"Biniyazova 2025 Cancers, section 3.3"
+can_os5_pct,10.9,[REG],"Biniyazova 2025 Cancers, section 3.3"
+nha_ghe_gdp_pct,2.5,[KZ-OFF],National Health Accounts 2023 report (NRCHD 2024): government health expenditure % of GDP
+nha_oop_che_pct,27.7,[KZ-OFF],Health expenditure bulletin 2023: out-of-pocket 27.693% of current health expenditure
+nha_oop_med_pct,53.8,[KZ-OFF],Health expenditure bulletin 2023: share of out-of-pocket spent on medicines
+heinemann_nv_gp_pct,22.2,[PUB],"Heinemann 2006 Table 2: grade 3-4 nausea/vomiting, GemCis"
+heinemann_nv_gem_pct,5.9,[PUB],"Heinemann 2006 Table 2: grade 3-4 nausea/vomiting, Gem"
+heinemann_cis_mg,50,[PUB],Heinemann 2006: cisplatin 50 mg/m2 days 1 and 15 every 4 weeks
+colucci_cis_mg,25,[PUB],Colucci 2010: cisplatin 25 mg/m2 weekly
+colucci_os_hr,1.10,[PUB],Colucci 2010 abstract: OS HR 1.10 (95% CI 0.89-1.35)
+ghar_cis_cost_diff,101,[PUB],Gharaibeh 2018 Results 3.2: GEM US$101 less expensive than CIS+GEM
+ghar_cis_qaly_diff,0.005,[PUB],Gharaibeh 2018 Results 3.2: GEM 0.005 QALYs more effective than CIS+GEM
+ghar_cap_icur,"180,503",[PUB],"Gharaibeh 2018 abstract: ICUR CAP+GEM vs GEM, US$/QALY"
+ghar_ox_icur,"197,993",[PUB],"Gharaibeh 2018 abstract: ICUR OX+GEM vs GEM, US$/QALY"
+reg_inpatient_pct,93,[REG],"Biniyazova 2026 Sci Rep, Supplementary Table 4: type of hospital, inpatient 4,249 (93%) vs daytime 340 (7%) incident hospitalisations"
+lap07_os_hr,1.19,[PUB],"Hammel 2016 (LAP07) JAMA 315:1844, Abstract and Results/Fig 2A: OS HR gemcitabine+erlotinib vs gemcitabine (double extraction: claude/v4/data/LAP07_extraction_note.md)"
+lap07_os_lo,0.97,[PUB],Hammel 2016 (LAP07): OS HR lower 95% CI
+lap07_os_hi,1.45,[PUB],Hammel 2016 (LAP07): OS HR upper 95% CI
+reg_folfirinox_pct,0.74,[REG],"Biniyazova 2026 Sci Rep, Results: 'The FOLFIRINOX regimen was administered in only 16 cases (0.74%)' (share of 2,155 first hospitalisations with a recorded regimen)"
+coch_plat_hr,0.94,[PUB],"Haggstrom 2024 Cochrane, Abstract and Results 3.1 / SoF 5: gemcitabine plus platinum vs gemcitabine, OS HR (6 RCTs, 1140 participants, low certainty); extraction_log_v4 X4-28"
+coch_plat_lo,0.81,[PUB],Haggstrom 2024: lower 95% CI (X4-28)
+coch_plat_hi,1.08,[PUB],Haggstrom 2024: upper 95% CI (X4-28)
+coch_fp_hr,0.88,[PUB],"Haggstrom 2024 Cochrane, Abstract and Analysis 3.1: gemcitabine plus fluoropyrimidine vs gemcitabine, OS HR (10 RCTs, 2718 participants, high certainty; capecitabine, fluorouracil, S-1, UFT); X4-29"
+coch_fp_lo,0.81,[PUB],Haggstrom 2024: lower 95% CI (X4-29)
+coch_fp_hi,0.95,[PUB],Haggstrom 2024: upper 95% CI (X4-29)
+reg_curative_pct,83,[REG],"Biniyazova 2026 Sci Rep, Results 'Treatment characteristics' (patients with known chemotherapy intent; Suppl. Table 5, N=873)"
+reg_adj_pct,14,[REG],"Biniyazova 2026 Sci Rep, Results 'Treatment characteristics' (Suppl. Table 5: 121/873)"
+reg_neo_pct,3,[REG],"Biniyazova 2026 Sci Rep, Results 'Treatment characteristics' (Suppl. Table 5: 24/873)"

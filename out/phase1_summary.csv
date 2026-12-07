@@ -1,0 +1,12 @@
+item,value,share
+"Patients with a chemotherapy regimen recorded at first hospitalisation, 2016-2023",2155,
+  of which gemcitabine-containing,1458,0.6766 of all
+  of which non-gemcitabine,697,
+Gemcitabine-containing: regimen listed in KP RK-2023 for advanced disease,1408,0.9657
+Gemcitabine-containing: regimen not listed in KP RK-2023,50,0.0343
+"Gemcitabine + any platinum (oxaliplatin, cisplatin or carboplatin, any combination)",577,0.3957
+Gemcitabine + capecitabine or erlotinib (phase 3 OS evidence vs GEM),13,0.0089
+"Five modelled strategies (GEM, GEMOX, GP, GEM-CAP, GEM-ERL)",1360,0.9328
+"Five modelled strategies, patients per year",170.0,
+"Gemcitabine-containing, patients per year",182.25,
+Years of observation,8,

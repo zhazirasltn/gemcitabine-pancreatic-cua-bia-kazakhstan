@@ -1,0 +1,21 @@
+"item","value_kzt","pct_ceiling"
+"Threshold, previous base (R01A day case; 1 case in GEM induction)",1278.02073846478,10.8424915137652
+"Threshold, R01A day case; 2 cases in GEM induction",1272.01029914232,10.7915000584732
+"Threshold, current base (R01A inpatient case; 2 cases in GEM induction)",198.401228984145,1.68319932285706
+"Threshold, R01A inpatient case; 1 case in GEM induction (alternative order)",213.426747756112,1.81067304442645
+"Step 1: GEM induction 1 -> 2 cases (at day tariff)",-6.01043932245193,-0.0509914552920081
+"Step 2: R01A day -> inpatient tariff (with 2 induction cases)",-1073.60907015818,-9.10830073561615
+"Step 2 analytic check: -(inpatient - day) x (discounted cases GEM-ERL - GEM) / erlotinib units per patient",-1073.60907015477,-9.1083007355872
+"Alternative order: tariff step with 1 induction case",-1064.59399070866,-9.03181846933876
+"Alternative order: induction step at inpatient tariff",-15.0255187719666,-0.127473721569392
+"Discounted KZG cases per patient, GEM-ERL (current base)",8.17159810650628,NA
+"Discounted KZG cases per patient, GEM (current base)",6.45360922126565,NA
+"Discounted erlotinib 100-mg units per patient (cost per 1 KZT of price)",218.305304433219,NA
+"Ceiling price per 100 mg, KZT",11787.15,NA
+"DV-49: threshold, pre-DV-49 AE set (with hand-foot syndrome; no nausea/vomiting, thrombocytopenia, anaemia)",221.765363803205,1.88141632034211
+"DV-49: threshold, new AEs added, hand-foot syndrome kept",198.401228984145,1.68319932285706
+"DV-49: threshold, current base (new AEs; hand-foot syndrome removed)",198.401228984145,1.68319932285706
+"DV-49 step A: new AEs (nausea/vomiting, thrombocytopenia, anaemia)",-23.36413481906,-0.198216997485058
+"DV-49 step B: hand-foot syndrome removed",0,0
+"DV-49 alternative order: hand-foot syndrome removed first",0,0
+"DV-49 alternative order: new AEs second",-23.36413481906,-0.198216997485058
